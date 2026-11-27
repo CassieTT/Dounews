@@ -1,4 +1,4 @@
-import { articles } from './data.js?v=20261127';
+import { articles } from './data.js?v=20261127-name';
 
 export const categories = [
   { id:'ai', label:'AI', en:'ARTIFICIAL INTELLIGENCE', title:'AI，创意的下一步。', desc:'从生成图像到共同思考，观察人与技术之间的新关系。' },
@@ -19,7 +19,7 @@ export function Icon({ name, context='home' }={}) {
 
 export function HeaderDesktop({ savedLabel='收藏 00', active='' }={}) {
   return `<header class="site-header" data-node-id="15:54">
-    <a class="wordmark" href="#/" aria-label="DOUNEWS 首页">DOUNEWS®</a>
+    <a class="wordmark" href="#/" aria-label="DOUNEWS 首页">DOUNEWS</a>
     <nav class="desktop-nav" aria-label="主要导航">
       <a href="#/" ${active==='home'?'aria-current="page"':''}>发现</a>
       <a href="#/archive" ${active==='archive'?'aria-current="page"':''}>全部资讯</a>

@@ -1,6 +1,6 @@
-import { updateBeijingClock } from './beijing-clock.js?v=20261127';
-import { articles } from './data.js?v=20261127';
-import { HeaderDesktop, ArticleCard, FooterDesktop, PageTitle, Filters, EmptyState, Icon, categories, categoryById, escapeHTML as esc, pad, assetSrc } from './components.js?v=20261127';
+import { updateBeijingClock } from './beijing-clock.js?v=20261127-name';
+import { articles } from './data.js?v=20261127-name';
+import { HeaderDesktop, ArticleCard, FooterDesktop, PageTitle, Filters, EmptyState, Icon, categories, categoryById, escapeHTML as esc, pad, assetSrc } from './components.js?v=20261127-name';
 
 const app=document.querySelector('#app');
 const menu=document.querySelector('#mobile-menu');
@@ -145,7 +145,7 @@ function topicsPage() {
 function notFound() { return `<main id="main" tabindex="-1">${PageTitle({kicker:'DOU / 404',title:'这条线索暂时找不到。',description:'页面可能已移动，回到发现页继续浏览。'})}${EmptyState({title:'还有更多设计，等你发现。',description:'从最新收录的内容开始。'})}</main>`; }
 function render({scroll=true,focus=true}={}) {
   const {parts,params}=route(),kind=parts[0]||'home';
-  let content,title='DOUNEWS® — 设计，正在发生。';
+  let content,title='DOUNEWS';
   if(kind==='home')content=homePage(params);
   else if(kind==='archive'){content=archivePage(params);title='全部资讯 — DOUNEWS';}
   else if(kind==='topic'){content=topicPage(parts[1],params);title=(categoryById[parts[1]]?.label||'主题')+' — DOUNEWS';}
