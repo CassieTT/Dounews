@@ -1,6 +1,6 @@
-import { updateBeijingClock } from './beijing-clock.js?v=20261126';
-import { articles } from './data.js?v=20261126';
-import { HeaderDesktop, ArticleCard, FooterDesktop, PageTitle, Filters, EmptyState, Icon, categories, categoryById, escapeHTML as esc, pad, assetSrc } from './components.js?v=20261126';
+import { updateBeijingClock } from './beijing-clock.js?v=20261127';
+import { articles } from './data.js?v=20261127';
+import { HeaderDesktop, ArticleCard, FooterDesktop, PageTitle, Filters, EmptyState, Icon, categories, categoryById, escapeHTML as esc, pad, assetSrc } from './components.js?v=20261127';
 
 const app=document.querySelector('#app');
 const menu=document.querySelector('#mobile-menu');

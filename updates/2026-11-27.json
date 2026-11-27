@@ -1,0 +1,39 @@
+{
+  "collectedAt": "2026-11-27",
+  "baseCommit": "8f852dbfad3b3adfa957f47b16254ab13a5be6f0",
+  "added": 3,
+  "total": 187,
+  "categories": {
+    "ai": 43,
+    "brand": 81,
+    "ip": 19,
+    "commerce": 44
+  },
+  "articles": [
+    {
+      "id": "amazon-autos-uk-2027-announcement",
+      "title": "Amazon Autos 将进入英国：把选车、估价与预约带进同一条购物路径",
+      "publishedAt": "2026-11-24",
+      "source": "https://www.aboutamazon.com/news/retail/amazon-autos-uk"
+    },
+    {
+      "id": "chatgpt-gpt62-chat-rollout-20261123",
+      "title": "GPT-6.2 开始进入 ChatGPT 聊天页：复杂指令和图像理解成为更新重点",
+      "publishedAt": "2026-11-23",
+      "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "id": "pentagram-parker-institute-identity-20261120",
+      "title": "Pentagram 为 Parker Institute 换新：用运动的方块讲清研究如何走向应用",
+      "publishedAt": "2026-11-20",
+      "source": "https://www.pentagram.com/work/parker-institute"
+    }
+  ],
+  "notes": [
+    "未将收录日期伪装为事件或发布日期。",
+    "IP 类本轮未找到近7日内足够可靠且未重复的条目，未强行新增。",
+    "3张新增封面均为原创文字卡，非官方项目图片。",
+    "npm 当前不可用，直接用 Node 执行 package.json 中 check/build 对应命令。",
+    "Aime 未有实际发布回执。"
+  ]
+}

@@ -1,4 +1,4 @@
-import { articles } from './data.js?v=20261126';
+import { articles } from './data.js?v=20261127';
 
 export const categories = [
   { id:'ai', label:'AI', en:'ARTIFICIAL INTELLIGENCE', title:'AI，创意的下一步。', desc:'从生成图像到共同思考，观察人与技术之间的新关系。' },
